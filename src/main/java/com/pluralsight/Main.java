@@ -16,7 +16,7 @@ public class Main {
 		myFamily.add(new Person("Zephaniah", "Hughes", 9));
 		myFamily.add(new Person("Ezra", "Aiden", 17));
 
-		
+
 		Collections.sort(myFamily);
 
 		for (Person p : myFamily) {
